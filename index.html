@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Product & Form</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Web Development Lab</h1>
+    <button id="themeToggle">🌙 Toggle Theme</button>
+  </header>
+
+  <!-- Product Card -->
+  <section class="product-section">
+    <div class="product-card">
+      <img id="productImage" src="https://via.placeholder.com/300x200" alt="Product Image" />
+      <h2>Wireless Headphones</h2>
+      <p>High-quality wireless headphones with noise cancellation.</p>
+      <h3>$99.99</h3>
+      <button id="addToCartBtn">Add to Cart</button>
+      <p id="cartMessage" class="success-message"></p>
+    </div>
+  </section>
+
+  <!-- Registration Form -->
+  <section class="form-section">
+    <h2>User Registration</h2>
+
+    <form id="registrationForm" novalidate>
+
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="fullName">
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="email">
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="password">
+          <button type="button" class="toggle-password" data-target="password">👁</button>
+        </div>
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="confirmPassword">
+          <button type="button" class="toggle-password" data-target="confirmPassword">👁</button>
+        </div>
+        <small class="error" id="confirmPasswordError"></small>
+      </div>
+
+      <button type="submit">Register</button>
+      <p id="formSuccess" class="success-message"></p>
+    </form>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
